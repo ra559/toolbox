@@ -55,6 +55,13 @@
             "description": "A lightweight, browser-based sticky notes application. Local Only. No sign-in required. Notes are saved in the browser's local storage.",
             "version": "1.0.0",
             "url":"https://ra559.github.io/cork_board/"
+        },
+         {
+            "id":"009",
+            "name": "Folio",
+            "description": "A lightweight, browser-based markdown editor and previewer with html and pdf export support. Works with local storage only.",
+            "version": "1.0.0",
+            "url":"https://ra559.github.io/folio/"
         }
 
     ]
